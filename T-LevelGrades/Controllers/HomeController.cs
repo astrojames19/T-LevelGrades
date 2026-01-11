@@ -23,6 +23,21 @@ namespace T_LevelGrades.Controllers
             return View();
         }
 
+        public IActionResult StudentGrades()
+        {
+            return View();
+        }
+
+        public IActionResult CreateEditGrade()
+        {
+            return View();
+        }
+
+        public IActionResult CreateEditGradeForm(StudentGrade model)
+        {
+            return RedirectToAction("StudentGrades");
+        }
+
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()
         {

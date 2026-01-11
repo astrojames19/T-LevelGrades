@@ -24,6 +24,8 @@ namespace T_LevelGrades
 
             app.UseRouting();
 
+
+
             app.UseAuthorization();
 
             app.MapControllerRoute(
